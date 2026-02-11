@@ -1,4 +1,4 @@
-# 👋 I'm Anurag Kotha (Thermoflux)
+# 👋 I'm Anurag
 **CTO | AI Systems Architect | Founding Engineer**
 
 I bridge the gap between frontier AI research and production-grade business value. My focus is on **agentic development**, **high-fidelity RAG**, and deploying autonomous multi-modal systems that move the needle for startups and enterprises.
